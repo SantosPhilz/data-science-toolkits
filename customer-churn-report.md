@@ -1,6 +1,6 @@
 # Monthly subscription churn scoring
 
-Fictional portfolio simulation. No real customer records or measured retention lift.
+Sample portfolio simulation. No real customer records or measured retention lift.
 
 Training: January–March 2025. Validation: May–June. Final holdout: August–September. April and July are gaps for 30-day label maturity.
 

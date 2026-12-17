@@ -1,6 +1,6 @@
 # Statistical toolkit | Synthetic learning-format examples
 
-This is a fictional research brief. Neither example represents participants or actual studies.
+This is a sample research brief. Neither example represents participants or actual studies.
 
 ## 1. Comparing training formats
 
